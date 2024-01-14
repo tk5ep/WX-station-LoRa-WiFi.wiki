@@ -40,6 +40,17 @@ Only ON APRS protocol is wanted. Either LoRa on 433.775 MHz or APRS-IS via Inter
 Normally the software takes care of this.<br />
 If you don't have any WiFi access, comment the line "define WITH_WIFI", this deselect all protocols that need an Internet access.<br />
 
+**SENSORS**<br />
+`#define WITH_BME280`<br />
+`//#define WITH_BME680`<br />
+`//#define WITH_SHT31`<br />
+`//#define WITH_RAIN                 // comment if NO rain sensor`<br />
+`//#define WITH_WIND`<br />
+`const float rainBucketCont = 0.28;  // rain sensor bucket containance in mm of water, depends on model`<br />
+
+Comment out the lines to match your sensors.<br />
+Only one of the 3 possible combined sensors.<br />
+
 
 
 
