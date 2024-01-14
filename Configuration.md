@@ -103,5 +103,29 @@ You can use my online map to get correct APRS coordinates : [http://egloff.eu/qr
 `#define TOPIC_RAIN24H         "wx/home/rain24h"	 // topic for the 24 h rain fall`<br />
 `#define TOPIC_WINDSPEEDSENSOR "wx/home/windspeedsensor" // topic to check if the RS485 dialog is OK`<br />
 `#define TOPIC_WINDDIRSENSOR   "wx/home/winddirsensor"   // topic to check if the RS485 dialog is OK`<br />
-`#define TOPIC_BATTERYVOLTAGE  "wx/home/batteryvoltage"` // topic to monitor the battery voltage<br />
+`#define TOPIC_BATTERYVOLTAGE  "wx/home/batteryvoltage"` // topic to monitor the battery voltage`<br />
+
+**OTA**<br />
+`#define OTA_username       "root"                      // OTA access login`<br />
+`#define OTA_password       "password"                  // OTA access password`<br />
+
+**NTP**<br />
+
+// ntp.ruleDST("CEST", Last, Sun, Mar, 2, 120); // last sunday in march 2:00, timetone +120min (+1 GMT + 1h summertime offset)
+`#define      DSTzone       "CEST"`<br />
+`const int8_t DSTweek       = 0; //Last, First, Second, Third, Fourth (0 - 4)`<br />
+`const int8_t DSTwday       = 0; // Sun, Mon, Tue, Wed, Thu, Fri, Sat (0 - 7)`<br />
+`const int8_t DSTmonth      = 3;`<br />
+`const int8_t DSTday        = 2;`<br />
+`const int8_t DSToffset     = 120;`<br />
+`//ntp.ruleSTD("CET", Last, Sun, Oct, 3, 60); // last sunday in october 3:00, timezone +60min (+1 GMT)`<br />
+`#define      STDzone       "CET"`<br />
+`const int8_t STDweek       = 0; //Last, First, Second, Third, Fourth (0 - 4)`<br />
+`const int8_t STDwday       = 0; // Sun, Mon, Tue, Wed, Thu, Fri, Sat (0 - 7)`<br />
+`const int8_t STDmonth      = 10;`<br />
+`const int8_t STDday        = 3;`<br />
+`const int8_t STDoffset     = 60;`<br />
+
+Adjust your own dailight saving time parameters here<br />
+http://www.timezoneconverter.com/cgi-bin/zoneinfo?s=standard&tz=Europe/Paris<br />
 
