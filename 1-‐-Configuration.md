@@ -1,5 +1,7 @@
 1) Chose the board you will be using :  
-Open the platformio.ini file and uncomment the board you want to use.  
+Open the platformio.ini file and uncomment the board you want to use.<br />
+The example below is for a LilyGo T3 v1.6 board.<br />
+![chose board](https://github.com/tk5ep/WX-station-LoRa-WiFi/blob/main/datas/chose-board.JPG)
 
 2) Modify the settings to fit your needs :  
 Open the settings.h file and comment/uncomment the parameters to fit your needs.  
