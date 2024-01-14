@@ -71,3 +71,13 @@ You can use my online map to get correct APRS coordinates : [http://egloff.eu/qr
 `#define APRS_IS_PASSWD   "11111"		    // APRS IS password, get it at https://apps.magicbug.co.uk/passcode/`<br />
 `#define APRS_IS_SERVER   "rotate.aprs.net"         // APRS server address, ie rotate.aprs.net`<br />
 `const int APRS_IS_SERVER_PORT = 14580;		    // APRS server port, default 14580`<br />
+
+**WIFI**
+`#define wifi_ssid              "WIFI_SSID"         // Change this to your WiFi SSID`<br />
+`#define wifi_password          "WIFI_PWD"          // Change this to your WiFi password`<br />
+`//#define WITH_STATIC_IP           		    // true=static address or false=DHCP`<br />
+`const IPAddress local_IP(44, 168, 80, 141);	    // Set your Static IP address like xxx,xxx,xxx,xxx`<br />
+`const IPAddress gateway(44, 168, 80, 129);	    // Set your Gateway IP address`<br />
+`const IPAddress subnet(255, 255, 255, 240);	    // Set your subnet mask`<br />
+`const IPAddress primaryDNS(44, 168, 80, 129);	    // optional, put 8.8.8.8 if you don't know`<br />
+
