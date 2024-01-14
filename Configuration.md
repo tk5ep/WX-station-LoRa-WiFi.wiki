@@ -81,3 +81,27 @@ You can use my online map to get correct APRS coordinates : [http://egloff.eu/qr
 `const IPAddress subnet(255, 255, 255, 240);	    // Set your subnet mask`<br />
 `const IPAddress primaryDNS(44, 168, 80, 129);	    // optional, put 8.8.8.8 if you don't know`<br />
 
+**WUNDERGOUND**<br />
+`#define WG_server "weatherstation.wunderground.com"   // Wunderground server address`<br />
+`#define WG_ID     "WG_ID"                             // Your WunderGround ID. You need to register to get this ID and Key`<br />
+`#define WG_PWD    "WG_KEY"                            // Your WunderGround key<br />
+
+**MQTT**<br />
+`#define mqtt_broker          "broker_address"           // the MQTT server`<br />
+`const int mqtt_port           = 1883;			 // MQTT server port 1883 by default`<br />
+`const byte mqtt_retained      = 0;                      // should the datas be retained ?`<br />
+`#define mqtt_username         ""			 // MQTT server username if needed, leave blank if not`<br />
+`#define mqtt_password         ""			 // MQTT server password if needed, leave blank if not`<br />
+`#define TOPIC_TEMP            "wx/home/temp"	         // topic for the temperature`<br />
+`#define TOPIC_HUMI            "wx/home/humi"	         // topic for the humidity`<br />
+`#define TOPIC_PRESS           "wx/home/press"	         // topic for the pressure`<br />
+`#define TOPIC_WINDSPEED       "wx/home/windspeed"	 // topic for the wind speed`<br />
+`#define TOPIC_WINDDIR         "wx/home/winddir"	 // topic for the wind direction`<br />
+`#define TOPIC_GUSTSPEED       "wx/home/gustspeed"	 // topic for the wind speed`<br />
+`#define TOPIC_GUSTDIR         "wx/home/gustdir"	 // topic for the wind direction`<br />
+`#define TOPIC_RAIN1H          "wx/home/rain1h"	         // topic for the rain fall`<br />
+`#define TOPIC_RAIN24H         "wx/home/rain24h"	 // topic for the 24 h rain fall`<br />
+`#define TOPIC_WINDSPEEDSENSOR "wx/home/windspeedsensor" // topic to check if the RS485 dialog is OK`<br />
+`#define TOPIC_WINDDIRSENSOR   "wx/home/winddirsensor"   // topic to check if the RS485 dialog is OK`<br />
+`#define TOPIC_BATTERYVOLTAGE  "wx/home/batteryvoltage"` // topic to monitor the battery voltage<br />
+
