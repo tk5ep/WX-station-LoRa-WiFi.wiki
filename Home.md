@@ -1,5 +1,7 @@
 Welcome on the (Patrick EGLOFF) WX LoRa station!
 
+![Full station picture](https://github.com/tk5ep/WX-station-LoRa-WiFi/blob/main/images/TK5KP-13-zoom.jpg)
+
 This project started as a test to make a small independent weather reporting station after the cheap commercial station I had flew away during a storm.
 Being a radioamateur (aka ham), I thought it would be a good idea to use our radio bands and modes.
 As, at the same time, I started to deploy a local APRS network, it was natural to use the APRS protocol to transmit datas over the air.
