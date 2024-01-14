@@ -51,7 +51,7 @@ Comment out the lines to match your sensors.<br />
 Only one of the 3 possible combined sensors.<br />
 
 **STATION**<br />
-`const String CALLSIGN = "TK5EP-14";             // callsign with SSID ex TK5EP-13`<br />
+`const String CALLSIGN = "NOCALL-13";            // callsign with SSID ex TK5EP-13`<br />
 `#define LATITUDE "4156.95N"                     // latitude in DDMM.MM ex : 4156.95N`<br />
 `#define LONGITUDE "00845.26E"                   // longitude in DDDMM.MM EAST ex: 00845.26E`<br />
 `const uint16_t ALTITUDE = 60;                   // home altitude in meters`<br />
@@ -111,14 +111,17 @@ You can use my online map to get correct APRS coordinates : [http://egloff.eu/qr
 
 **NTP**<br />
 
-// ntp.ruleDST("CEST", Last, Sun, Mar, 2, 120); // last sunday in march 2:00, timetone +120min (+1 GMT + 1h summertime offset)
+`// last sunday in march 2:00, timetone +120min (+1 GMT + 1h summertime offset)`<br />
+
 `#define      DSTzone       "CEST"`<br />
 `const int8_t DSTweek       = 0; //Last, First, Second, Third, Fourth (0 - 4)`<br />
 `const int8_t DSTwday       = 0; // Sun, Mon, Tue, Wed, Thu, Fri, Sat (0 - 7)`<br />
 `const int8_t DSTmonth      = 3;`<br />
 `const int8_t DSTday        = 2;`<br />
 `const int8_t DSToffset     = 120;`<br />
-`//ntp.ruleSTD("CET", Last, Sun, Oct, 3, 60); // last sunday in october 3:00, timezone +60min (+1 GMT)`<br />
+
+`// last sunday in october 3:00, timezone +60min (+1 GMT)`<br />
+
 `#define      STDzone       "CET"`<br />
 `const int8_t STDweek       = 0; //Last, First, Second, Third, Fourth (0 - 4)`<br />
 `const int8_t STDwday       = 0; // Sun, Mon, Tue, Wed, Thu, Fri, Sat (0 - 7)`<br />
