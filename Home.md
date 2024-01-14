@@ -18,4 +18,5 @@ Now this project can :
 * Wind sensors are using RS485 ModBus interface.
 * Combined temperature, humidity, pressure sensors possible BME280, BME680, SHT31.
 * Rain sensor is a tipping bucket sensor. (for the moment)
+* Fully configurable thru a unique configuration file.
 
