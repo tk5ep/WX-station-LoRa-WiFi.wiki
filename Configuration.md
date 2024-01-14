@@ -28,12 +28,18 @@ If you need some debugging, it makes the serial port more verbose.
 If you want to use a OLED display that uses the SH1106 driver (mainly 1.3" wide), uncomment this line.<br />
 The T3 module and other boards have onboard 0.96" displays, so this is not recommanded. Normally, the software takes care of this.<br />
 
-**PROTOCOLS**
-`#define WITH_APRS_LORA                          // use APRS LoRa or not<br />`
-`//#define WITH_APRS_IS				// use APRS-IS instead of APRS via LoRa<br />`
-`#define WITH_WIFI                               // needed for MQTT, WUNDERGROUND, APRS-IS and WEBPAGE<br />`
-`#define WITH_WUNDERGROUND                       // send WX repots to Wunderground<br />`
-`#define WITH_MQTT			        // use MQTT broker or not<br />`
-`#define SEND_BAT_INFO <br />                    // send battery voltage in APRS packets<br />`
+**PROTOCOLS**<br />
+`#define WITH_APRS_LORA                          // use APRS LoRa or not`<br />
+`//#define WITH_APRS_IS				 // use APRS-IS instead of APRS via LoRa<`<br />
+`#define WITH_WIFI                               // needed for MQTT, WUNDERGROUND, APRS-IS and WEBPAGE`<br />
+`#define WITH_WUNDERGROUND                       // send WX repots to Wunderground`<br />
+`#define WITH_MQTT   		  	         // use MQTT broker or not`<br />
+`#define SEND_BAT_INFO <br />                    // send battery voltage in APRS packets`<br />
+
+Only ON APRS protocol is wanted. Either LoRa on 433.775 MHz or APRS-IS via Internet.<br />
+Normally the software takes care of this.<br />
+If you don't have any WiFi access, comment the line "define WITH_WIFI", this deselect all protocols that need an Internet access.<br />
+
+
 
 
