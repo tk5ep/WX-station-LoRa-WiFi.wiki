@@ -2,7 +2,7 @@ Welcome on the (Patrick EGLOFF) WX LoRa station!
 
 This project started as a test to make a small independent weather reporting station after the cheap commercial station I had flew away during a storm.
 Being a radioamateur (aka ham), I thought it would be a good idea to use our radio bands and modes.
-As, at the same time I started to deploy a local APRS network, it was natural to use the APRS protocol to transmit datas over the air.
+As, at the same time, I started to deploy a local APRS network, it was natural to use the APRS protocol to transmit datas over the air.
 
 As the project grew up, I added more and more functions, until I was satisfied (for the moment).
 
@@ -11,3 +11,9 @@ Now this project can :
 * Transmit datas via APRS in LoRa and APRS-IS mode.
 * Push the datas to Wunderground.
 * Push to datas to a MQTT broker
+* Display a Web page with all datas.
+* Support OTA updates.
+* Wind sensors are using RS485 ModBus interface.
+* Combined temperature, humidity, pressure sensors possible BME280, BME680, SHT31.
+* Rain sensor is a tipping bucket sensor. (for the moment)
+
