@@ -1,6 +1,7 @@
 The sensors should now be connected to the board.<br />
 
 **COMPONENTS**<br />
+***
 I've bought most of the material on Aliexpress. I give the item numbers below, the links I would give only work for a specific language : <br />
 
 * The LilyGo T3 v1.6.1 board on the LiLygo shop item 4001178678568.html<br />
@@ -13,10 +14,12 @@ I've bought most of the material on Aliexpress. I give the item numbers below, t
  An aditionnal 12V small power supply is needed to supply the complete board. (DC-DC converter and RS485 sensors)<br />
 
 **WIRING**<br />
+***
 The wiring diagram for a T3 board is as shown : <br />
 ![https://github.com/tk5ep/WX-station-LoRa-WiFi/blob/main/datas/wx_station_interconnection.PNG](https://github.com/tk5ep/WX-station-LoRa-WiFi/blob/main/datas/wx_station_interconnection.PNG)
 
-**CASING**
+**CASING**<br />
+***
 I have wired all the modules on a test board on which I've soldered female pins.<br />
 Unfortunately, the RS485<>TTL board doesn't have a standard pin spacing. Some tweaking is necessary. <br />
 
