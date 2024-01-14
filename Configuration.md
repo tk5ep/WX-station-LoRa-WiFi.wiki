@@ -7,20 +7,19 @@ The lines have enough comments to explain what they do.
 
 
 **DEBUGGING** part.  
-If you need some debugging, it makes the serial port more verbose.  
+If you need some debugging, it makes the serial port more verbose.<br />
 
+`//#define DEBUG_RAIN    // debug the rain function`<br />
+`//#define DEBUG_WIND    // debug the win function`<br />
+`//#define DEBUG_BME     // debug the BME sensors`<br />
+`//#define DEBUG_SHT     // debug the SHT31 sensor`<br />
+`//#define DEBUG_TIME    // debug the time routine`<br />
+`//#define DEBUG_WG      // debug the Wunderground routine`<br />
+`//#define DEBUG_RS485   // debug the RS485 protocol`<br />
+`//#define DEBUG_NTP     // debug the NTP routine `<br />
+`//#define DEBUG_BAT     // debug the battery routine`<br />
 
-`//#define DEBUG_RAIN    // debug the rain function`  
-`//#define DEBUG_WIND    // debug the win function`  
-`//#define DEBUG_BME     // debug the BME sensors`  
-`//#define DEBUG_SHT     // debug the SHT31 sensor`  
-`//#define DEBUG_TIME    // debug the time routine`  
-`//#define DEBUG_WG      // debug the Wunderground routine`  
-`//#define DEBUG_RS485   // debug the RS485 protocol`  
-`//#define DEBUG_NTP     // debug the NTP routine `  
-`//#define DEBUG_BAT     // debug the battery routine`
-
-**DISPLAY** settings<br />
+**DISPLAY**<br />
 `//#define HAS_SH110X        // remove "//"" if using a SH110X OLED display instead of SSD1306`<br />
 `const byte ECOMODE               = 2;             	   // screensaver 0=OFF 1=PERMANENT 2=ONLY BETWEEN TX`<br />
 `const bool DISPLAY_CARDINAL      = false;             // display directions on OLED. true = cardinal. false = degrees`<br />
@@ -51,6 +50,24 @@ If you don't have any WiFi access, comment the line "define WITH_WIFI", this des
 Comment out the lines to match your sensors.<br />
 Only one of the 3 possible combined sensors.<br />
 
+**STATION**<br />
+`const String CALLSIGN = "TK5EP-14";             // callsign with SSID ex TK5EP-13`<br />
+`#define LATITUDE "4156.95N"                     // latitude in DDMM.MM ex : 4156.95N`<br />
+`#define LONGITUDE "00845.26E"                   // longitude in DDDMM.MM EAST ex: 00845.26E`<br />
+`const uint16_t ALTITUDE = 60;                   // home altitude in meters`<br />
+`#define WITH_SEALEVELPRESSURE                   // if pressure reporterd at sealevel is wanted`<br />
 
+You can use my online map to get correct APRS coordinates : [http://egloff.eu/qralocator](http://egloff.eu/qralocator)<br />
 
+**APRS LoRa**<br />
+`const float TXFREQUENCY                = 433.775;  // TX frequency in MHz`<br />
+`const int   TXPERIOD                   = 120;      // TX period in seconds`<br />
+`const int   TXPOWER                    = 20;       // power in dBm`<br />
+`#define     COMMENT                    ""          // short info in beacon. Leave blank if not wanted`<br />
+`#define     WITH_DIGIPEATING                       // if we want the APRS frames to be repeated (adds WIDE1-1)`<br />
 
+**APRS-IS**<br />
+`#define APRS_IS_CALLSIGN "NOCALL-13"		    // APRS IS callsign with SSID, normally -13`<br />
+`#define APRS_IS_PASSWD   "11111"		    // APRS IS password, get it at https://apps.magicbug.co.uk/passcode/`<br />
+`#define APRS_IS_SERVER   "rotate.aprs.net"         // APRS server address, ie rotate.aprs.net`<br />
+`const int APRS_IS_SERVER_PORT = 14580;		    // APRS server port, default 14580`<br />
