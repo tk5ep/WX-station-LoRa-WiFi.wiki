@@ -1,0 +1,1 @@
+The sensors should now be connected to the board.
