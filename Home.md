@@ -1,6 +1,6 @@
 Welcome on the (Patrick EGLOFF) WX LoRa station!
 
-![Full station picture](https://github.com/tk5ep/WX-station-LoRa-WiFi/blob/main/images/TK5KP-13-zoom.jpg)
+<img src="[/img/contact.png](https://github.com/tk5ep/WX-station-LoRa-WiFi/blob/main/images/TK5KP-13-zoom.jpg)" alt="image" width="200" height="auto">
 
 This project started as a test to make a small independent weather reporting station after the cheap commercial station I had flew away during a storm.
 Being a radioamateur (aka ham), I thought it would be a good idea to use our radio bands and modes.
