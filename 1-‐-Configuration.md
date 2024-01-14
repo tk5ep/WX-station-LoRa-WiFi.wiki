@@ -131,6 +131,6 @@ You can use my online map to get correct APRS coordinates : [http://egloff.eu/qr
 `const int8_t STDday        = 3;`<br />
 `const int8_t STDoffset     = 60;`<br />
 
-Adjust your own dailight saving time parameters here<br />
+Adjust your own daylight saving time parameters here<br />
 http://www.timezoneconverter.com/cgi-bin/zoneinfo?s=standard&tz=Europe/Paris<br />
 
