@@ -53,9 +53,9 @@ Comment out the lines to match your sensors.<br />
 Only one of the 3 possible combined sensors.<br />
 
 **STATION**<br />
-`const String CALLSIGN = "NOCALL-13";            // callsign with SSID ex TK5EP-13`<br />
-`#define LATITUDE "4156.95N"                     // latitude in DDMM.MM ex : 4156.95N`<br />
-`#define LONGITUDE "00845.26E"                   // longitude in DDDMM.MM EAST ex: 00845.26E`<br />
+`const String CALLSIGN   = "NOCALL-13";          // callsign with SSID ex TK5EP-13`<br />
+`cont float latitude     = 41.9491;              // latitude in DD.MMMM`<br />
+`const float longitude   = 8.75438;              // longitude in DD.MMM`<br />
 `const uint16_t ALTITUDE = 60;                   // home altitude in meters`<br />
 `#define WITH_SEALEVELPRESSURE                   // if pressure reporterd at sealevel is wanted`<br />
 
