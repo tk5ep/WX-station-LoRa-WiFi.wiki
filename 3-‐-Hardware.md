@@ -28,7 +28,7 @@ By default the settings.h file sets the default addresses for the windspeed sens
 The sensor address can be changed with the manufacturer software or with the WX station software.<br />
 
 Do the following :<br />
-Only the windvane should be connected to the module.<br />
+Only the windvane should be connected to the RS485 interface.<br />
 On the T3 board, the pin IO25 should be tied to the 3V3 pin.<br />
 The green LED should light up. Press the RESET button.<br />
 The OLED should confirm that the address has been changed. Remove power on module, the link from pin IO25 to 3V3 and the 12V supply to the sensor.<br />
@@ -44,8 +44,10 @@ Unfortunately, the RS485<>TTL board doesn't have a standard pin spacing. Some tw
 ![https://github.com/tk5ep/WX-station-LoRa-WiFi/blob/main/datas/WX-station-board.jpg](https://github.com/tk5ep/WX-station-LoRa-WiFi/blob/main/datas/WX-station-board.jpg)
 
 The protection box is an IP67 plastic box.<br />
-After a bad oxydation experience, I've varnished all connections as well as the surface of all modules. Care has to be taken not to pu any varnish on the very small sensor on the BEM280 board.<br />
+After a previous bad oxydation experience, I've varnished all connections as well as the surface of all modules. Care has to be taken not to put any varnish on the very small sensor on the BEM280 board.<br />
 The SHT31 sensor has a Teflon membrane that is normally protecting a bit the sensor, it "might" be better than the BME280 on this point.<br />
+
+The i2C sensor is connected on pins IO21 (SDA) and IO22 (SCL). The VCC line is connected to the 3V3 pin, and GND to GND.<br />
 
 I've put the temperature/humidity/sensor (BME280) in a pill tube in which I've made 2 large cuts to let the air flow through it.<br />
 To ensure some protection against insects, dust, etc..., I have rolled a dishwashing scouring pad around the tube. <br />
