@@ -1,4 +1,4 @@
-Welcome on the (Patrick EGLOFF) WX LoRa station!<br />
+Welcome on my WX LoRa station project!<br />
 
 <img src="https://github.com/tk5ep/WX-station-LoRa-WiFi/blob/main/images/TK5KP-13-zoom.jpg" alt="WX station on air" width="200" height="auto">
 
