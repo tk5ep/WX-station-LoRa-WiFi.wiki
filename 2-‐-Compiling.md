@@ -1,5 +1,6 @@
 Now that the settings are done, you can compile and upload the software to the board.<br />
 
+As already mentionend, I will not explain the usage of Visual Studio code, but only a short help.<br />
 To compile it, follow the steps on the below picture : <br />
 ![https://github.com/tk5ep/WX-station-LoRa-WiFi/blob/main/datas/build.JPG](https://github.com/tk5ep/WX-station-LoRa-WiFi/blob/main/datas/build.JPG)
 
