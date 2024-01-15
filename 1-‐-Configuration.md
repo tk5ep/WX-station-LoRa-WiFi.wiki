@@ -20,6 +20,7 @@ If you need some debugging, it makes the serial port more verbose.<br />
 `//#define DEBUG_RS485   // debug the RS485 protocol`<br />
 `//#define DEBUG_NTP     // debug the NTP routine `<br />
 `//#define DEBUG_BAT     // debug the battery routine`<br />
+`//#define DEBUG_I2C     // launch i2C scanner at startup`<br />
 
 **DISPLAY**<br />
 `//#define HAS_SH110X        // remove "//"" if using a SH110X OLED display instead of SSD1306`<br />
