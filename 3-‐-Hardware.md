@@ -13,7 +13,7 @@ I've bought most of the material on Aliexpress. I give the item numbers below, t
 | The DC-DC converter           | item 32653212622.html        |
 | The BME280                    | item 32862421810.html        |
 
- An aditionnal 12V small power supply (like a wall plug) is needed to supply the complete board. (DC-DC converter and RS485 sensors)<br />
+ An additional 12V small power supply (like a wall plug) is needed to supply the complete board. (DC-DC converter and RS485 sensors)<br />
 
 **WIRING**<br />
 ***
@@ -34,6 +34,7 @@ The green LED should light up. Press the RESET button.<br />
 The OLED should confirm that the address has been changed. Remove power on module, the link from pin IO25 to 3V3 and the 12V supply to the sensor.<br />
 
 Reconnect both sensors and restart everything.<br />
+Remember that all the RS485 ModBus sensors are all connected in parallel on the A+, B-, GND and +12V pins. If the distance between the module and the sensors are over a few meters, a 120 ohms terminator resistance must be soldered on the end of the bus on the sensor side.<br />
 
 **CASING**<br />
 ***
@@ -43,6 +44,8 @@ Unfortunately, the RS485<>TTL board doesn't have a standard pin spacing. Some tw
 ![https://github.com/tk5ep/WX-station-LoRa-WiFi/blob/main/datas/WX-station-board.jpg](https://github.com/tk5ep/WX-station-LoRa-WiFi/blob/main/datas/WX-station-board.jpg)
 
 The protection box is an IP67 plastic box.<br />
+After a bad oxydation experience, I've varnished all connections as well as the surface of all modules. Care has to be taken not to pu any varnish on the very small sensor on the BEM280 board.<br />
+The SHT31 sensor has a Teflon membrane that is normally protecting a bit the sensor, it "might" be better than the BME280 on this point.<br />
 
 I've put the temperature/humidity/sensor (BME280) in a pill tube in which I've made 2 large cuts to let the air flow through it.<br />
 To ensure some protection against insects, dust, etc..., I have rolled a dishwashing scouring pad around the tube. <br />
