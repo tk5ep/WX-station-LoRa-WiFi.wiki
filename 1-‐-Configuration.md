@@ -8,8 +8,11 @@ Open the settings.h file and comment/uncomment the parameters to fit your needs.
 The lines have enough comments to explain what they do.  
 
 
-**DEBUGGING** part.  
+**DEBUGGING**
+***
+  
 If you need some debugging, it makes the serial port more verbose.<br />
+In case of trouble with the i2C devices for example, you can select the DEBUG_I2C option. At startup, all i2C devices are scanned and displayed.<br />
 
 `//#define DEBUG_RAIN    // debug the rain function`<br />
 `//#define DEBUG_WIND    // debug the win function`<br />
