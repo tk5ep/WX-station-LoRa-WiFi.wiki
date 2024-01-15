@@ -1,5 +1,8 @@
 Welcome on my WX LoRa station project!<br />
 
+⚠️ This project, even if fully operationnal, is still under development.<br />
+This Wiki has started on january 14 2024.<br />
+
 <img src="https://github.com/tk5ep/WX-station-LoRa-WiFi/blob/main/images/TK5KP-13-zoom.jpg" alt="WX station on air" width="200" height="auto">
 
 This project started as a test to make a small independent weather reporting station after the cheap commercial station I had flew away during a storm.<br />
