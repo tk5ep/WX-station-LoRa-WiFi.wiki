@@ -2,7 +2,7 @@ The sensors should now be connected to the board.<br />
 
 **COMPONENTS**<br />
 ***
-I've bought most of the material on Aliexpress. I give the item numbers below, the links I would give only work for a specific language : <br />
+I've bought most of the material on Aliexpress. I give the item numbers below, the links I would give only work for a specific language.<br />
 
 |          Part                 |            Item              |
 | --------------------------    |------------------------------|
@@ -13,7 +13,7 @@ I've bought most of the material on Aliexpress. I give the item numbers below, t
 | The DC-DC converter           | item 32653212622.html        |
 | The BME280                    | item 32862421810.html        |
 
- An aditionnal 12V small power supply is needed to supply the complete board. (DC-DC converter and RS485 sensors)<br />
+ An aditionnal 12V small power supply (like a wall plug) is needed to supply the complete board. (DC-DC converter and RS485 sensors)<br />
 
 **WIRING**<br />
 ***
