@@ -19,6 +19,6 @@ Now this project can :<br />
 * Wind sensors are using RS485 ModBus interface.
 * Combined temperature, humidity, pressure sensors possible BME280, BME680, SHT31.
 * Rain sensor is a tipping bucket sensor. (for the moment)
-* Fully configurable thru a unique configuration file.
+* Fully configurable through a unique configuration file.
 
 :warning: For the moment, only the LilyGo T3 v1.6.1 and LilyGo T-beam v1.1 with SX1278 have been tested.<br />
