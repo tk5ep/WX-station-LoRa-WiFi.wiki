@@ -37,6 +37,11 @@ These debugging infos show up in blue.<br />
 
 **WEB PAGE**
 ***
+![https://github.com/tk5ep/WX-station-LoRa-WiFi/blob/main/datas/webpage.JPG](https://github.com/tk5ep/WX-station-LoRa-WiFi/blob/main/datas/webpage.JPG)
 
+This page can be accessed with a browser at the IP address shown on the OLED at startup or on the serial port.<br/>
+It displays most measures and informations as canbe seen on the upper screenshot.<br />
 
- 
+The Web server also allows an update via OTA (On The Air).<br />
+Go to the address shown at startup followed by /update, like http://192.168.0.102/update<br />
+![https://github.com/tk5ep/WX-station-LoRa-WiFi/blob/main/datas/screen1-ota.JPG](https://github.com/tk5ep/WX-station-LoRa-WiFi/blob/main/datas/screen1-ota.JPG)
