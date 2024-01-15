@@ -1,11 +1,11 @@
 How to use the software.<br />
 
 The software has 3 interfaces : <br />
-* The OLED screen<br />
+* <a id='OLED'>The OLED screen</a><br />
 * The serial COM port<br />
 * The Web page<br />
 
-**OLED**
+[OLED](#OLED)
 ***
 
 The OLED screen is ,of course, only interesting when the station is close. ;-) <br />
