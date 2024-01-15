@@ -7,8 +7,9 @@ The software has 3 interfaces : <br />
 
 **OLED**
 ***
-When used in a remote site, the OLED can be shut OFF permanently, between each transmission or never.<br />
+
 The OLED screen is ,of course, only interesting when the station is close. ;-) <br />
+When used on a remote site, the OLED can be shut OFF permanently, between each transmission or never.<br />
 But for maintenance purpose, it is interesting to have the OLED display all informations during transmission. If ECOMODE is set to "2", the OLED will activate the display 5 seconds before transmission, showing the measured datas and also the transmitted APRS packet.<br />
 It will go to sleep just after that.<br />
 ![https://github.com/tk5ep/WX-station-LoRa-WiFi/blob/main/datas/wx-station-screen2-en.png](https://github.com/tk5ep/WX-station-LoRa-WiFi/blob/main/datas/wx-station-screen2-en.png)
@@ -40,13 +41,13 @@ These debugging infos show up in blue.<br />
 ![https://github.com/tk5ep/WX-station-LoRa-WiFi/blob/main/datas/webpage.JPG](https://github.com/tk5ep/WX-station-LoRa-WiFi/blob/main/datas/webpage.JPG)
 
 This page can be accessed with a browser at the IP address shown on the OLED at startup or on the serial port.<br/>
-It displays most measures and informations as canbe seen on the upper screenshot.<br />
+It displays most measures and informations as can be seen on the upper screenshot.<br />
 
 The Web server also allows an update via OTA (On The Air).<br />
-Go to the address shown at startup followed by /update, like http://192.168.0.102/update<br />
+Go to the address shown at startup followed by /update, like **http://192.168.0.102/update**<br />
 ![https://github.com/tk5ep/WX-station-LoRa-WiFi/blob/main/datas/screen1-ota.JPG](https://github.com/tk5ep/WX-station-LoRa-WiFi/blob/main/datas/screen1-ota.JPG)
 
-Once you've compiled your project, the folder in which you have copied your project should contain be a subfolder **/pio/build** subfolder.<br />
+Once you've compiled your project, the folder in which you have copied your project should contain a subfolder **/pio/build**.<br />
 In this subfolder, you will find at least one subfolder named by your environment corresponding to the board you have selected in platformio.h.<br />
 Most certainly **/pio/build/ttgo-LILYGO_T3_V1_6**<br />
 
