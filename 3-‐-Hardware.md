@@ -4,12 +4,14 @@ The sensors should now be connected to the board.<br />
 ***
 I've bought most of the material on Aliexpress. I give the item numbers below, the links I would give only work for a specific language : <br />
 
-* The LilyGo T3 v1.6.1 board on the LiLygo shop item 4001178678568.html<br />
-* The RS485 interface is item 1005001621746811.html<br />
-* The windvane and windspeed item 1005005500304078.html<br />
-* The rain tiping bucket sensor item 2026877912.html<br />
-* The DC-DC converter item 32653212622.html<br />
-* The BME280 item 32862421810.html<br />
+|          Part                 |            Item              |
+| --------------------------    |------------------------------|
+| The LilyGo T3 v1.6.1 board    | item 4001178678568.html      |
+| The RS485 interface           | item 1005001621746811.html   |
+| The windvane and windspeed    | item 1005005500304078.html   |
+| The rain tiping bucket sensor | item 2026877912.html         |
+| The DC-DC converter           | item 32653212622.html        |
+| The BME280                    | item 32862421810.html        |
 
  An aditionnal 12V small power supply is needed to supply the complete board. (DC-DC converter and RS485 sensors)<br />
 
