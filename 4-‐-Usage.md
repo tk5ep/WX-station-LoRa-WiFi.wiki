@@ -46,10 +46,10 @@ The Web server also allows an update via OTA (On The Air).<br />
 Go to the address shown at startup followed by /update, like http://192.168.0.102/update<br />
 ![https://github.com/tk5ep/WX-station-LoRa-WiFi/blob/main/datas/screen1-ota.JPG](https://github.com/tk5ep/WX-station-LoRa-WiFi/blob/main/datas/screen1-ota.JPG)
 
-Once you've compiled your project, the the folder in which you have copied your project, there should be a subfolder /pio/build subfolder.<br />
-In this subfolder, you will find at least on subfolder named by your environment corresponding to the board you have selected in platformio.h.<br />
-Most certainly ttgo-LILYGO_T3_V1_6<br />
+Once you've compiled your project, the folder in which you have copied your project should contain be a subfolder **/pio/build** subfolder.<br />
+In this subfolder, you will find at least one subfolder named by your environment corresponding to the board you have selected in platformio.h.<br />
+Most certainly **ttgo-LILYGO_T3_V1_6**<br />
 
-With the "Select file" in the OTA screen, select the file named **firmware.bin**. The OTA upload should start and the progress bar should show the upload state.<br />
+With the "Select file" in the OTA screen, select the file named **firmware.bin** found in this last subfolder. The OTA upload should start and the progress bar should show the upload state.<br />
 Once completely uploaded, the updated software is loaded in the module that should restart.<br />
 
