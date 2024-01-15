@@ -18,18 +18,39 @@ I've bought most of the material on Aliexpress. I give the item numbers below, t
 The wiring diagram for a T3 board is as shown : <br />
 ![https://github.com/tk5ep/WX-station-LoRa-WiFi/blob/main/datas/wx_station_interconnection.PNG](https://github.com/tk5ep/WX-station-LoRa-WiFi/blob/main/datas/wx_station_interconnection.PNG)
 
+**RS485 SENSOR SETUP**
+***
+The RS485 wind sensors are all coming with the same ModBus address 0x01. It is necessary to change at least one of the 2 sensors.<br />
+By default the settings.h file sets the default addresses for the windspeed sensor to address 0x01 and the windvane to 0x02.<br />
+
+The sensor address can be changed with the manufacturer software or with the WX station software.<br />
+
+Do the following :<br />
+Only the windvane should be connected to the module.<br />
+On the T3 board, the pin IO25 should be tied to the 3V3 pin.<br />
+The green LED should light up. Press the RESET button.<br />
+The OLED should confirm that the address has been changed. Remove power on module, the link from pin IO25 to 3V3 and the 12V supply to the sensor.<br />
+
+Reconnect both sensors and restart everything.<br />
+
 **CASING**<br />
 ***
-I have wired all the modules on a test board on which I've soldered female pins.<br />
+I have wired all the modules on a test board on which I've soldered female pins. The modules have male pins soldered and they can be plugged onto the "main" board.<br />
 Unfortunately, the RS485<>TTL board doesn't have a standard pin spacing. Some tweaking is necessary. <br />
 
 ![https://github.com/tk5ep/WX-station-LoRa-WiFi/blob/main/datas/WX-station-board.jpg](https://github.com/tk5ep/WX-station-LoRa-WiFi/blob/main/datas/WX-station-board.jpg)
 
 The protection box is an IP67 plastic box.<br />
 
-I've put the temperature/humidity/sensor (BME280) in a pill tube in which I've made 2 large cuts to let the air flow thru it. To ensure some protection against insects, dust, etc... I have rolled a dishwashing scouring pad around the tube. <br />
+I've put the temperature/humidity/sensor (BME280) in a pill tube in which I've made 2 large cuts to let the air flow through it.<br />
+To ensure some protection against insects, dust, etc..., I have rolled a dishwashing scouring pad around the tube. <br />
 ![https://github.com/tk5ep/WX-station-LoRa-WiFi/blob/main/datas/BME280-casing.jpg](https://github.com/tk5ep/WX-station-LoRa-WiFi/blob/main/datas/BME280-casing.jpg)
 
 The whole is housed in a recovered weather shed.<br />
 ![https://github.com/tk5ep/WX-station-LoRa-WiFi/blob/main/datas/BME280-casing-2.jpg](https://github.com/tk5ep/WX-station-LoRa-WiFi/blob/main/datas/BME280-casing-2.jpg)
 
+**FINAL ASSEMBLY**<br />
+The sensors and box are fastened to some tubes with collars and small plates.<br />
+![https://github.com/tk5ep/WX-station-LoRa-WiFi/blob/main/datas/TK5KP-13-zoom.jpg](https://github.com/tk5ep/WX-station-LoRa-WiFi/blob/main/datas/TK5KP-13-zoom.jpg)
+
+This should complete the assembly.
