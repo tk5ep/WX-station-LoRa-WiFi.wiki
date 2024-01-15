@@ -25,9 +25,9 @@ Unfortunately, the RS485<>TTL board doesn't have a standard pin spacing. Some tw
 
 ![https://github.com/tk5ep/WX-station-LoRa-WiFi/blob/main/datas/WX-station-board.jpg](https://github.com/tk5ep/WX-station-LoRa-WiFi/blob/main/datas/WX-station-board.jpg)
 
-The plastic box is an IP67 protection box.<br />
+The protection box is an IP67 plastic box.<br />
 
-I've put the temperature/humidity/sensor (BME280) in a pill tube in which I've made 2 large cuts to let the air flow in it. To ensure some protection against insects, dust, etc... I have rolled a dishwashing scouring pad around the tube. <br />
+I've put the temperature/humidity/sensor (BME280) in a pill tube in which I've made 2 large cuts to let the air flow thru it. To ensure some protection against insects, dust, etc... I have rolled a dishwashing scouring pad around the tube. <br />
 ![https://github.com/tk5ep/WX-station-LoRa-WiFi/blob/main/datas/BME280-casing.jpg](https://github.com/tk5ep/WX-station-LoRa-WiFi/blob/main/datas/BME280-casing.jpg)
 
 The whole is housed in a recovered weather shed.<br />
