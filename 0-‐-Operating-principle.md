@@ -1,5 +1,10 @@
 The operating principle of the WX station is described here.<br />
 
+This project has been thinked to be easily build around an commercial available board without any additional hardware.<br />
+It measures temperature, humidity, pressure, wind speed & direction, rainfall, battery voltage.<br />
+
+The datas can be viewed on an OLED screen, a onboard Web server, on APRS maps, on Wunderground and any other graphical tool through the MQTT push.<br />
+
 The software main loop works at a 1 second rate.<br />
 There are several counters that are counting : TX period, 10 s, 1 min, 2 mins, 10 mins, 1 hour and 1 day.<br />
 
