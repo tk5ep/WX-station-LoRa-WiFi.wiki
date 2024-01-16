@@ -27,3 +27,7 @@ The last hour rain value is resetted.<br />
 
 **Each day**<br />
 The daily rain value is resetted.<br />
+
+**Each TX period**<br />
+Measures battery/temperature/humidity/pressure.<br />
+Transmits all datas over the set protocols (APRS LoRa, APRS-IS, Wunderground, MQTT).<br />
