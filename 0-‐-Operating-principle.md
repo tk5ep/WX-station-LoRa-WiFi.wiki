@@ -20,7 +20,7 @@ The rain values are calculated.<br />
 The display is refreshed with updates datas.
 
 **Each 2 min**<br />
-The sliding wind value over the last 2 min are calculated.<br />
+The sliding wind values over the last 2 min are calculated.<br />
 
 **Each hour**<br />
 The last hour rain value is resetted.<br />
