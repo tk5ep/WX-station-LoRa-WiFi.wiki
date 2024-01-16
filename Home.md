@@ -11,9 +11,9 @@ As, at the same time, I started to deploy a local APRS network, it was natural t
 
 As the project grew up, I added more and more functions, until I was satisfied (for the moment).<br />
 
-Now this project can :<br /> 
+Now this project features are :<br /> 
 * Multiple ESP32 LoRa boards are possible.
-* Measure temperature, humidity, pressure, wind speed and direction, rainfall.
+* Measure temperature, humidity, pressure, wind speed and direction, rainfall, battery voltage.
 * Transmit datas via APRS in LoRa and APRS-IS mode.
 * Push the datas to Wunderground.
 * Push to datas to a MQTT broker
