@@ -18,7 +18,7 @@ I've bought most of the material on Aliexpress. I give the item numbers below, t
 **WIRING**<br />
 ***
 The wiring diagram for a T3 board is as shown : <br />
-
+![https://github.com/tk5ep/WX-station-LoRa-WiFi/blob/main/datas/wx_station_interconnection.PNG](https://github.com/tk5ep/WX-station-LoRa-WiFi/blob/main/datas/wx_station_interconnection.PNG)
 
 **RS485 SENSOR SETUP**
 ***
