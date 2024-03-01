@@ -35,11 +35,11 @@ The OLED should confirm that the address has been changed. Remove power on modul
 
 Reconnect both sensors and restart everything.<br />
 The software can change any address to any other address. By default, it changes 0x01 to 0x02.<br />
-Changing the following 2 parameters, will change the any address to any other. ie 0x02 to 0x01.<br />
-const uint8_t OldSensorAddress         = 0x01;<br />
-const uint8_t NewSensorAddress         = 0x02;<br />
+Changing the following 2 parameters in the settings.h file, will change the any address to any other. ie 0x02 to 0x01.<br />
+`const uint8_t OldSensorAddress         = 0x02;`<br />
+`const uint8_t NewSensorAddress         = 0x01;`<br />
  
-Remember that all the RS485 ModBus sensors are all connected in parallel on the A+, B-, GND and +12V pins. If the distance between the module and the sensors are over a few meters, a 120 ohms terminator resistance must be soldered on the end of the bus on the sensor side.<br />
+Remember that all the RS485 ModBus sensors are connected in parallel, this is A+, B-, GND and +12V pins. If the distance between the module and the sensors are over a few meters, a 120 ohms terminator resistance must be soldered on the end of the bus on the sensor side.<br />
 
 **CASING**<br />
 ***
