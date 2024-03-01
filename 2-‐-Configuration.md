@@ -1,3 +1,5 @@
+⚠️ Always use the latest settings.h file that comes with a newer version. There might be new parameters with a newer version.<br />
+
 1) Chose the board you will be using :  
 Open the platformio.ini file and uncomment the board you want to use.<br />
 The example below is for a LilyGo T3 v1.6 board.<br />
@@ -5,7 +7,7 @@ The example below is for a LilyGo T3 v1.6 board.<br />
 
 2) Modify the settings to fit your needs :  
 Open the settings.h file and comment/uncomment the parameters to fit your needs.  
-The lines have enough comments to explain what they do.  
+The lines have enough comments to explain what they do. Here some explanations...  
 
 
 **DEBUGGING**<br />
@@ -37,14 +39,15 @@ The T3 module and other boards have onboard 0.96" displays, so this is not recom
 `#define WITH_WIFI                               // needed for MQTT, WUNDERGROUND, APRS-IS and WEBPAGE`<br />
 `#define WITH_WUNDERGROUND                       // send WX repots to Wunderground`<br />
 `#define WITH_MQTT   		  	         // use MQTT broker or not`<br />
-`#define SEND_BAT_INFO <br />                    // send battery voltage in APRS packets`<br />
+`#define SEND_BAT_INFO                          // send battery voltage in APRS packets`<br />
 
-Only ON APRS protocol is wanted. Either LoRa on 433.775 MHz or APRS-IS via Internet.<br />
+Only ONE APRS protocol is wanted. Either LoRa on 433.775 MHz or APRS-IS via Internet.<br />
 Normally the software takes care of this.<br />
 If you don't have any WiFi access, comment the line "define WITH_WIFI", this deselect all protocols that need an Internet access.<br />
 
 **SENSORS**<br />
 `#define WITH_BME280`<br />
+`//#define WITH_BMP280`<br />
 `//#define WITH_BME680`<br />
 `//#define WITH_SHT31`<br />
 `//#define WITH_RAIN                 // comment if NO rain sensor`<br />
@@ -71,7 +74,6 @@ You can use my online map to get correct APRS coordinates : [http://egloff.eu/qr
 `#define     WITH_DIGIPEATING                       // if we want the APRS frames to be repeated (adds WIDE1-1)`<br />
 
 **APRS-IS**<br />
-`#define APRS_IS_CALLSIGN "NOCALL-13"		    // APRS IS callsign with SSID, normally -13`<br />
 `#define APRS_IS_PASSWD   "11111"		    // APRS IS password, get it at https://apps.magicbug.co.uk/passcode/`<br />
 `#define APRS_IS_SERVER   "rotate.aprs.net"         // APRS server address, ie rotate.aprs.net`<br />
 `const int APRS_IS_SERVER_PORT = 14580;		    // APRS server port, default 14580`<br />
