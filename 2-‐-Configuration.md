@@ -62,7 +62,7 @@ Only one of the 3 possible combined sensors.<br />
 `cont float latitude     = 41.9491;              // latitude in DD.MMMM`<br />
 `const float longitude   = 8.75438;              // longitude in DD.MMM`<br />
 `const uint16_t ALTITUDE = 60;                   // home altitude in meters`<br />
-`#define WITH_SEALEVELPRESSURE                   // if pressure reporterd at sealevel is wanted`<br />
+`#define WITH_SEALEVELPRESSURE                   // if pressure corrected to sealevel is wanted`<br />
 
 You can use my online map to get correct APRS coordinates : [http://egloff.eu/qralocator](http://egloff.eu/qralocator)<br />
 
@@ -72,6 +72,8 @@ You can use my online map to get correct APRS coordinates : [http://egloff.eu/qr
 `const int   TXPOWER                    = 20;       // power in dBm`<br />
 `#define     COMMENT                    ""          // short info in beacon. Leave blank if not wanted`<br />
 `#define     WITH_DIGIPEATING                       // if we want the APRS frames to be repeated (adds WIDE1-1)`<br />
+
+Adjust TXPERIOD to your needs. 600 (10 minutes) is probably enough, as this is the update rate for WX stations on the APRS network.<br />
 
 **APRS-IS**<br />
 `#define APRS_IS_PASSWD   "11111"		    // APRS IS password, get it at https://apps.magicbug.co.uk/passcode/`<br />
