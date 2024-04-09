@@ -8,7 +8,7 @@ The software has 3 interfaces : <br />
 **OLED**
 ***
 
-The OLED screen is ,of course, only interesting when the station is close. ;-) <br />
+The OLED screen is ,of course, only interesting when the station is close to the operator. ;-) <br />
 When used on a remote site, the OLED can be shut OFF permanently, between each transmission or never.<br />
 But for maintenance purpose, it is interesting to have the OLED display all informations during transmission. If ECOMODE is set to "2", the OLED will activate the display 5 seconds before transmission, showing the measured datas and also the transmitted APRS packet.<br />
 It will go to sleep just after that.<br />
@@ -23,6 +23,8 @@ During normal operating, it displays all the initiliazings and phases.<br />
 
 The settings.h file allows to make the serial port more verbose than during a normal usage.<br />
 
+`//#define DEBUG_GLOBAL`<br />
+`//#define DEBUG_WIFI`<br />
 `//#define DEBUG_RAIN    // debug the rain function`<br />
 `//#define DEBUG_WIND    // debug the win function`<br />
 `//#define DEBUG_BME     // debug the BME sensors`<br />
