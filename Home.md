@@ -23,5 +23,7 @@ Now this project features are :<br />
 * Combined temperature, humidity, pressure sensors possible BME280, BME680, SHT31.
 * Rain sensor is a tipping bucket sensor. (for the moment)
 * Fully configurable through a unique configuration file.
+* APRS LoRa fallback is APRS-IS fails due to bad WiFi or Internet connection
+
 
 :warning: For the moment, only the LilyGo T3 v1.6.1 and LilyGo T-beam v1.1 with SX1278 have been tested.<br />
