@@ -9,6 +9,10 @@ The example below is for a LilyGo T3 v1.6 board.<br />
 Open the settings.h file and comment/uncomment the parameters to fit your needs.  
 The lines have enough comments to explain what they do. Here some explanations...  
 
+3) Modify the sensors address. They are normaly supplied with the same default address 0x01.
+Connect one Sensor on the MODBUS, connect the pin IO25 on Vcc (the green LED should light up) and push reset.
+The procedure tries to find a sensor up to address 10, then changes this address to the one set in settings.h with the NewsSensorAddress parameter.
+You need to do this for each sensor if needed, and recompile and reload the software after having changed the NewSensorAddress parameter.
 
 **DEBUGGING**<br />
 If you need some debugging, it makes the serial port more verbose.<br />
